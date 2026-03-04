@@ -1,0 +1,331 @@
+.pdf-upload-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.upload-container {
+  flex: 1;
+  max-width: 800px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.upload-header {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  left: 2rem;
+  top: 2rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.upload-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+}
+
+.upload-header p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 1.1rem;
+}
+
+.upload-section {
+  padding: 3rem;
+}
+
+.file-upload-area {
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  transition: border-color 0.3s, background-color 0.3s;
+  margin-bottom: 2rem;
+}
+
+.file-upload-area:hover {
+  border-color: #4f46e5;
+  background-color: #f8fafc;
+}
+
+.upload-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.file-upload-area h3 {
+  margin: 0 0 0.5rem 0;
+  color: #374151;
+}
+
+.file-upload-area p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.file-input {
+  display: none;
+}
+
+.file-label {
+  display: inline-block;
+  background: #4f46e5;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: 500;
+}
+
+.file-label:hover {
+  background: #4338ca;
+}
+
+.selected-file {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f0f9ff;
+  border: 1px solid #0ea5e9;
+  border-radius: 8px;
+  color: #0c4a6e;
+}
+
+.selected-file p {
+  margin: 0.25rem 0;
+  font-weight: 500;
+}
+
+.upload-actions {
+  text-align: center;
+}
+
+.upload-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.upload-btn:hover:not(:disabled) {
+  background: #059669;
+}
+
+.upload-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.processing-section {
+  padding: 3rem;
+  text-align: center;
+}
+
+.processing-animation {
+  margin-bottom: 2rem;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 4px solid #f3f4f6;
+  border-top: 4px solid #4f46e5;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.processing-section h3 {
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.processing-section p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4f46e5, #10b981);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  color: #4f46e5;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.processing-steps {
+  text-align: left;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.step {
+  padding: 0.5rem 0;
+  color: #9ca3af;
+  transition: color 0.3s;
+}
+
+.step.completed {
+  color: #10b981;
+  font-weight: 500;
+}
+
+.summary-section {
+  padding: 3rem;
+}
+
+.summary-section h3 {
+  color: #374151;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.summary-content {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.quiz-preview {
+  background: #fefefe;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.quiz-preview h3 {
+  color: #4f46e5;
+  margin-bottom: 1rem;
+}
+
+.quiz-info {
+  margin-bottom: 2rem;
+}
+
+.quiz-info p {
+  margin: 0.5rem 0;
+  color: #374151;
+}
+
+.quiz-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #4338ca;
+}
+
+.btn-secondary {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #4b5563;
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .pdf-upload-page {
+    padding: 1rem;
+  }
+  
+  .upload-container {
+    margin: 0;
+  }
+  
+  .upload-header {
+    padding: 1.5rem;
+  }
+  
+  .back-btn {
+    left: 1rem;
+    top: 1rem;
+  }
+  
+  .upload-section,
+  .processing-section,
+  .summary-section {
+    padding: 2rem;
+  }
+  
+  .file-upload-area {
+    padding: 2rem;
+  }
+  
+  .quiz-actions {
+    flex-direction: column;
+  }
+}

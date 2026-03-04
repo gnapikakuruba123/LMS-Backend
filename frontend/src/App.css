@@ -1,0 +1,23 @@
+.app {
+  min-height: 100vh;
+  background-color: var(--background-white);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure all page containers use flexbox for proper footer positioning */
+.landing-page,
+.login-page,
+.signup-page,
+.dashboard-page,
+.quiz-list-page,
+.create-quiz-page,
+.quiz-taking-page,
+.quiz-results-page,
+.my-attempts-page,
+.change-password-page,
+.pdf-upload-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
